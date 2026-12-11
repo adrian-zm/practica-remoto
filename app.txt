@@ -1,1 +1,2 @@
 Versión 1.0 - Proyecto base
+Función de notificaciones (añadida por A)
